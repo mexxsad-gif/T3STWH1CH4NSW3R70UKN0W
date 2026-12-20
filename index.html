@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SYSTEM // ACCESS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="terminal" id="terminal">
+
+    <div class="prompt">init secure session --auth=required --timeout=1206s</div>
+
+    <div class="leet">70U KN0W TH3 P4SSW0RD WR1T3 1T R1GHT N0W PL34SE.</div>
+
+    <div class="timer-wrap">
+      <div class="timer-label">TIME REMAINING</div>
+      <div class="timer" id="timer">20:06</div>
+    </div>
+
+    <div class="title">WR1T3 P4SSW0RD</div>
+
+    <form id="passForm" autocomplete="off">
+      <div class="input-row" id="inputRow">
+        <span class="caret">&gt;</span>
+        <input type="password" id="password" placeholder="ENTER ACCESS CODE" maxlength="16" autofocus />
+      </div>
+      <button type="submit">SUBMIT</button>
+      <div class="status" id="status"></div>
+    </form>
+
+    <div class="footer">// encrypted transmission ends here //</div>
+
+  </div>
+
+  <div class="overlay" id="overlay">
+    <div class="overlay-content">
+      <h1 id="overlayTitle">ACCESS GRANTED</h1>
+      <p id="overlayText">// channel unlocked //</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
